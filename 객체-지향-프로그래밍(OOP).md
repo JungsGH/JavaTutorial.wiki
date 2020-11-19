@@ -8,3 +8,4 @@
 - 캡슐화(은닉화) : 내부의 동작 방법을 단단한 케이스 안으로 숨기고 사용자에게 그 부품의 사용방법만을 노출
 - 인터페이스 : 부품들 간의 약속
 ***
+![](https://s3.ap-northeast-2.amazonaws.com/opentutorials-user-file/module/516/1878.gif)
