@@ -9,3 +9,9 @@
 - 인터페이스 : 부품들 간의 약속
 ***
 ![](https://s3.ap-northeast-2.amazonaws.com/opentutorials-user-file/module/516/1878.gif)
+- Caculator : 클래스
+- c1, c2 (객체) : 인스턴스
+- left, right (변수) : 상태
+- 객체의 기능을 수행하는 것 : 행위
+***
+
