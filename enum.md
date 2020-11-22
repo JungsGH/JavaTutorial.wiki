@@ -24,3 +24,4 @@ enum Gender{
 	MALE, FEMALE;
 }
 ```
+위와 같이 Gender타입의 변수에는 MALE이나 FEMALE만 대입 가능
